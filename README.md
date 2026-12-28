@@ -1,4 +1,4 @@
-# Wazuh Alert Triage and Detection.
+# Wazuh Alert Triage and Detection- win-endpoint
 
 Alert triage, attack simulation, and custom detection rules, built hands-on with Wazuh and Sysmon on a Windows endpoint and a Linux manager. Analysis was done, all activity was authorised, in a personal lab. Names, hostnames and IP addresses are placeholders.
 
