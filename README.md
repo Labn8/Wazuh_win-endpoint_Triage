@@ -1,6 +1,6 @@
-# Wazuh Alert Triage and Detection Lab
+# Wazuh Alert Triage and Detection.
 
-Alert triage, attack simulation, and custom detection rules, built hands-on with Wazuh and Sysmon on a Windows endpoint and a Linux manager. Analysis was done with help from Claude, an AI assistant. All activity was authorised, in a personal lab. Names, hostnames and IP addresses are placeholders.
+Alert triage, attack simulation, and custom detection rules, built hands-on with Wazuh and Sysmon on a Windows endpoint and a Linux manager. Analysis was done, all activity was authorised, in a personal lab. Names, hostnames and IP addresses are placeholders.
 
 ## What I practised
 
