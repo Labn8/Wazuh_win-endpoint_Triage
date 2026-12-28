@@ -1,7 +1,5 @@
 # Wazuh Alert Analysis Report: win-endpoint
 
-Prepared with Claude · December 23, 2026
-
 ## Summary
 
 No malicious activity was identified in the events examined. The critical alert examined was a false positive. A connection to port 4444 found during that investigation was confirmed by the analyst as a lab test. Some alerts are not yet verified, and medium and low alerts have not been analysed.
