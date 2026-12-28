@@ -36,8 +36,4 @@ A second, trickier version of the same pattern showed up with scheduled task cre
   - [`local_rules_100120.xml`](rules/local_rules_100120.xml): closes a discovery-command detection gap
   - [`local_rules_100130.xml`](rules/local_rules_100130.xml): closes a scheduled-task-persistence detection gap
 
-## Not yet done
 
-- A handful of alerts (a second critical alert, 12 of 13 high-severity repeats, two failed-login sources) are logged as pending or unconfirmed in the full report rather than closed out
-- Medium and low severity alerts have not been systematically analysed
-- SOC automation (Shuffle/TheHive-style triage) is a planned next step, held off until manual investigation was solid
