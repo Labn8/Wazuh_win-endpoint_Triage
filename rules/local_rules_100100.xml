@@ -1,0 +1,13 @@
+<!-- Tuning rule: suppresses a specific, verified-benign sdbinst.exe
+     invocation (Windows Program Compatibility Assistant service).
+     Keeps the original rule (92058) active for anything that doesn't
+     match this exact process/command/parent combination. -->
+<group name="windows,sysmon,">
+  <rule id="100100" level="3">
+    <if_sid>92058</if_sid>
+    <field name="win.eventdata.image" type="pcre2">(?i)^C:\\+Windows\\+System32\\+sdbinst\.exe$</field>
+    <field name="win.eventdata.commandLine" type="pcre2">(?i)sdbinst\.exe"? -m -bg$</field>
+    <field name="win.eventdata.parentCommandLine" type="pcre2">(?i)svchost\.exe.+-s PcaSvc$</field>
+    <description>Expected Windows compatibility maintenance (sdbinst.exe)</description>
+  </rule>
+</group>
